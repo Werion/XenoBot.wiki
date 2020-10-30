@@ -1,0 +1,1 @@
+Witaj na wiki (albo raczej poradniku instalacji bota)
