@@ -4,10 +4,13 @@
 Musisz mieć zainsalowanego pythona na maszynie (oczywiste)
 
 ### Po 2 
+Musisz mieć zainstalowanego discord.py (na tym operuje tem bot)
+
+### Po 3 
 Pobierz plik bot.py z głównego repozytorium (master),
 oraz cały folder "cogs" wraz z zawartością
 
-### Po 3
+### Po 4
 Utwóż plik .env i wpisz do niego:
 `BOT_TOKEN=[]` zamiast klamerek wstaw swój token bota
 
