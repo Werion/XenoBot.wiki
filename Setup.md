@@ -12,6 +12,7 @@ oraz cały folder "cogs" wraz z zawartością
 
 ### Po 4
 Utwóż plik .env i wpisz do niego:
+
 `BOT_TOKEN=[]` zamiast klamerek wstaw swój token bota
 
 `BOT_OWNER=[]` zamiast klamerek wstaw swoje ID Discorda (NIE TOKEN)
