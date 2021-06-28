@@ -13,6 +13,7 @@ oraz cały folder "cogs" wraz z zawartością
 ### Po 4
 Utwóż plik .env i wpisz do niego:
 `BOT_TOKEN=[]` zamiast klamerek wstaw swój token bota
+
 `BOT_OWNER=[]` zamiast klamerek wstaw swoje ID Discorda (NIE TOKEN)
 
 ## Jeżeli nie masz tokenu bota, to wejdź [tutaj](https://discord.com/developers) i stwórz aplikacje.
