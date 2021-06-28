@@ -4,7 +4,7 @@
 Musisz mieć zainsalowanego pythona na maszynie (oczywiste)
 
 ### Po 2 
-Musisz mieć zainstalowanego discord.py (na tym operuje tem bot)
+Musisz mieć zainstalowanego discord.py oraz inne rzeczy które są w requirements.txt
 
 ### Po 3 
 Pobierz plik bot.py z głównego repozytorium (master),
